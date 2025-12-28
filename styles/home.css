@@ -1,0 +1,416 @@
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-shadow: none;
+   color: rgb(27, 26, 26);
+}
+
+.section1{
+  background-color: rgb(234, 244, 248);
+  width: 100%;
+  height: 350px;
+}
+header{
+  width: 100%;
+  height: 60px;
+  background-color: rgb(234, 244, 248);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  
+}
+header p{
+  margin-left: 20px;
+  font-size: 25px;
+   color: rgb(27, 26, 26);
+}
+
+nav ul li {
+  list-style: none;
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 50px;
+  
+}
+
+nav ul li a{
+  text-decoration: none;
+  color: rgb(27, 26, 26);
+  
+}
+
+nav ul li a:hover{
+  background-color: rgb(224, 240, 247);
+  color: rgb(10, 10, 10);
+  transition: 0.15s;
+  padding: 5px;
+  border-radius: 5px;
+}
+.intro{
+  height: 290px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.text{
+  display: inline-block;
+  align-items: center;
+  margin: 10px;
+  padding: 15px;
+  line-height: 30px;
+  vertical-align: top;
+
+}
+.text .cafifa{
+  font-size: 24px;
+  font-weight: 600;
+
+}
+
+.text .extra{
+  font-size: 18px;
+  font-weight: 400;
+
+}
+
+.sawir{
+  margin-left: 25px;
+  display: inline-block;
+  align-items: center;
+
+}
+
+.sawir img{
+  display: flex;
+  align-items: center;
+  width: 250px;
+  height: 250px;
+  margin-right: 15px;
+  border-radius: 75px;
+  
+}
+
+.intro button{
+  width: 105px;
+  height: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-top: 15px;
+  border: none;
+  margin-right: 6px;
+}
+
+.view{
+  background-color: rgb(38, 125, 238);
+  color: white;
+  padding: 5px;
+}
+
+
+
+.section2{
+  background-color: whitesmoke;
+  width: 100%;
+  height: 350px;
+}
+
+.skill{
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  color:  rgb(35, 30, 30);
+  text-align: left;
+  padding-top: 15px;
+  padding-bottom: 0;
+  margin-left: 20px;
+  
+}
+
+.container{
+  background-color: whitesmoke;
+    display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 270px;
+}
+
+.html {
+   border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+  width: 220px;
+  height: 230px;
+  margin-right: 10px;
+  vertical-align: top;
+
+}
+.html img{
+  width: 100px;
+  margin-top: 10px;
+  margin-left: 25%;
+}
+
+.html h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.html p{
+ font-size: 16px;
+ text-align: center;
+ font-weight: 500;
+  margin-top: 5px;
+}
+
+.css {
+
+    width: 220px;
+  height: 230px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+
+}
+.css img{
+  width: 100px;
+  margin-top: 10px;
+  margin-left: 25%;
+}
+
+.css h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.css p{
+ font-size: 16px;
+ text-align: center;
+ font-weight: 500;
+ margin-top: 5px;
+}
+
+.js {
+   border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+    width: 220px;
+  height: 230px;
+  margin-right: 10px;
+
+}
+.js img{
+  width: 100px;
+  margin-top: 10px;
+  margin-left: 25%;
+}
+
+.js h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.js p{
+ font-size: 16px;
+ text-align: center;
+ font-weight: 500;
+  margin-top: 5px;
+}
+
+
+.section3{
+  background-color: rgb(234, 244, 248);
+  width: 100%;
+  height: 350px;
+  display: grid;
+}
+
+.feature{
+  display: block;
+  font-size: 24px;
+  font-weight: 600;
+  color:  rgb(35, 30, 30);
+  text-align: left;
+  padding-top: 15px;
+  padding-bottom: 0;
+  margin-left: 20px;
+  
+}
+
+.container1{
+  background-color: rgb(234, 244, 248);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 270px;
+}
+
+.todo {
+   border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+  width: 205px;
+  height: 230px;
+  margin-right: 10px;
+  vertical-align: top;
+
+}
+.divimg{
+  background-color: rgb(237, 234, 234);
+  width: 115px;
+  height: 70px;
+  margin-top: 30px;
+  margin-left: 25%;
+}
+
+.todo h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.todo p{
+ font-size: 14px;
+ text-align: center;
+ font-weight: 500;
+  margin-top: 5px;
+}
+
+.todo button{
+  width: 90px;
+  font-size: 14px;
+margin-left: 25%;
+margin-top: 10px;
+background-color: none;
+cursor: pointer;
+
+}
+
+.todo button:hover{
+  background-color: rgb(50, 248, 76);
+  width: 100px;
+  border-radius: 10px;
+  border: none;
+}
+
+.amazon {
+
+    width: 205px;
+  height: 230px;
+  margin-right: 10px;
+  border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+
+}
+.divimg{
+  background-color: rgb(237, 234, 234);
+  width: 115px;
+  height: 70px;
+  margin-top: 30px;
+  margin-left: 25%;
+}
+
+.amazon h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.amazon p{
+ font-size: 14px;
+ text-align: center;
+ font-weight: 500;
+ margin-top: 5px;
+}
+
+.amazon button{
+  width: 90px;
+  font-size: 14px;
+margin-left: 25%;
+margin-top: 10px;
+background-color: none;
+cursor: pointer;
+
+}
+
+.amazon button:hover{
+  background-color: rgb(50, 248, 76);
+  width: 100px;
+  border-radius: 10px;
+  border: none;
+}
+
+.portfolio {
+   border-radius: 5px;
+  border: solid rgb(158, 158, 158);
+    width: 205px;
+  height: 230px;
+  margin-right: 10px;
+
+}
+.divimg{
+  background-color: rgb(237, 234, 234);
+  width: 115px;
+  height: 70px;
+  margin-top: 30px;
+  margin-left: 25%;
+}
+
+.portfolio h1{
+  text-align: center;
+  margin-top: 8px;
+
+}
+
+.portfolio p{
+ font-size: 14px;
+ text-align: center;
+ font-weight: 500;
+  margin-top: 5px;
+}
+
+.portfolio button{
+  width: 90px;
+  font-size: 14px;
+margin-left: 25%;
+margin-top: 10px;
+background-color: none;
+cursor: pointer;
+
+}
+
+.portfolio button:hover{
+  background-color: rgb(50, 248, 76);
+  width: 100px;
+  border-radius: 10px;
+  border: none;
+}
+
+
+footer{
+  padding-top: 70px;
+  width: 100%;
+  height: 50px;
+  background-color: rgb(234, 244, 248);
+}
+
+.footer{
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  vertical-align: top;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+footer img{
+  width: 20px;
+}
+

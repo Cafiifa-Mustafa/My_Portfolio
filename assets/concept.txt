@@ -1,0 +1,5 @@
+transition
+opacity
+cursor
+box-shadow
+vertical align top
